@@ -6,7 +6,7 @@ Information on this project can be found on CMS Confluence at https://confluence
 # How to Run This Code
 Set parameters in cell 6. Push 'Run all'. Output will be in the community engagement volume. 
 
-Alternatively, please use the associated job and parameteres therein: https://cms-dataconnect.cloud.databricks.com/jobs/224376011799569?o=667862292061707
+Alternatively, please use the associated job and parameters therein: https://cms-dataconnect.cloud.databricks.com/jobs/224376011799569?o=667862292061707
 
 # Contact Information
 Michael McCamman, Index Analytics\
