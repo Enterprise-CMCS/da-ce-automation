@@ -34,8 +34,10 @@
   "languages": [
     "Jupyter Notebook"
   ],
-  "maintenance": "",
-  "contractNumber": [],
+  "maintenance": "contract",
+  "contractNumber": [
+    "75FCMC22A0018:75FCMC26F0028"
+  ],
   "SBOM": "https://github.com/Enterprise-CMCS/da-ce-automation/network/dependencies",
   "relatedCode": [],
   "reusedCode": [],
@@ -47,8 +49,8 @@
   },
   "tags": [],
   "contact": {
-    "email": "",
-    "name": ""
+    "email": "mmccamman@index-analytics.com",
+    "name": "Michael McCamman"
   },
   "feedbackMechanism": "https://github.com/Enterprise-CMCS/da-ce-automation/issues",
   "AIUseCaseID": "0",
