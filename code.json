@@ -1,17 +1,19 @@
 {
   "name": "da-ce-automation",
   "version": "",
-  "description": "",
+  "description": "Codebase associated with the construction of the Community Engagement Early Warning Deck.",
   "longDescription": "",
   "status": "",
   "permissions": {
     "licenses": [
       {
         "name": "CC0-1.0",
-        "URL": ""
+        "URL": "https://github.com/Enterprise-CMCS/da-ce-automation"
       }
     ],
-    "usageType": [],
+    "usageType": [
+      "governmentWideReuse"
+    ],
     "exemptionText": ""
   },
   "organization": "Centers for Medicare & Medicaid Services",
@@ -34,8 +36,10 @@
   "languages": [
     "Jupyter Notebook"
   ],
-  "maintenance": "",
-  "contractNumber": [],
+  "maintenance": "contract",
+  "contractNumber": [
+    "CONT-2026-72138"
+  ],
   "SBOM": "https://github.com/Enterprise-CMCS/da-ce-automation/network/dependencies",
   "relatedCode": [],
   "reusedCode": [],
@@ -45,10 +49,12 @@
     "lastModified": "2026-11-10T21:39:38Z",
     "metadataLastUpdated": "2026-12-22T14:57:55.452Z"
   },
-  "tags": [],
+  "tags": [
+    "community engagement"
+  ],
   "contact": {
-    "email": "",
-    "name": ""
+    "email": "mmccamman@index-analytics.com",
+    "name": "Michael McCamman"
   },
   "feedbackMechanism": "https://github.com/Enterprise-CMCS/da-ce-automation/issues",
   "AIUseCaseID": "0",
