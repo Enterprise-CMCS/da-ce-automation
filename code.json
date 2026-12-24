@@ -2,13 +2,13 @@
   "name": "da-ce-automation",
   "version": "",
   "description": "Codebase associated with the construction of the Community Engagement Early Warning Deck.",
-  "longDescription": "",
-  "status": "",
+  "longDescription": "This repository contains the codebase associated with the construction of the Community Engagement Early Warning Deck. The deck is built by a Databricks notebook (Automated Early Warning Deck.ipynb) on DataConnect, either run directly (set parameters in cell 6, then Run all) or through the associated Databricks job, which takes the report month (YYYYMM) as a parameter. Output is written to the community engagement volume.",
+  "status": "Development",
   "permissions": {
     "licenses": [
       {
-        "name": "CC0-1.0",
-        "URL": "https://github.com/Enterprise-CMCS/da-ce-automation"
+        "name": "None",
+        "URL": "N/A"
       }
     ],
     "usageType": [
@@ -25,14 +25,18 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 6313,
+  "laborHours": 6331,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
   },
-  "platforms": [],
-  "categories": [],
-  "softwareType": "",
+  "platforms": [
+    "other"
+  ],
+  "categories": [
+    "data-analytics"
+  ],
+  "softwareType": "standalone/other",
   "languages": [
     "Jupyter Notebook"
   ],
@@ -47,7 +51,7 @@
   "date": {
     "created": "2026-11-10T15:25:16Z",
     "lastModified": "2026-11-10T21:39:38Z",
-    "metadataLastUpdated": "2026-12-22T14:57:55.452Z"
+    "metadataLastUpdated": "2026-12-23T15:11:52.350Z"
   },
   "tags": [
     "community engagement"
@@ -59,13 +63,19 @@
   "feedbackMechanism": "https://github.com/Enterprise-CMCS/da-ce-automation/issues",
   "AIUseCaseID": "0",
   "localisation": false,
-  "repositoryType": "",
+  "repositoryType": "data",
   "userInput": false,
-  "fismaLevel": "",
-  "group": "",
+  "fismaLevel": "moderate",
+  "group": "CMCS/DSG",
   "projects": [],
-  "systems": [],
-  "subsetInHealthcare": [],
-  "userType": [],
+  "systems": [
+    "DataConnect"
+  ],
+  "subsetInHealthcare": [
+    "medicaid"
+  ],
+  "userType": [
+    "government"
+  ],
   "maturityModelTier": 0
 }
