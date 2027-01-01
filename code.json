@@ -19,7 +19,7 @@
   "organization": "Centers for Medicare & Medicaid Services",
   "repositoryURL": "https://github.com/Enterprise-CMCS/da-ce-automation",
   "repositoryHost": "github.com/Enterprise-CMCS",
-  "repositoryVisibility": "private",
+  "repositoryVisibility": "public",
   "homepageURL": "",
   "downloadURL": "",
   "disclaimerURL": "",
@@ -50,8 +50,8 @@
   "partners": [],
   "date": {
     "created": "2026-11-10T15:25:16Z",
-    "lastModified": "2026-11-10T21:39:38Z",
-    "metadataLastUpdated": "2026-12-24T16:25:44.635Z"
+    "lastModified": "2026-12-29T18:09:52Z",
+    "metadataLastUpdated": "2027-01-01T00:05:23.462Z"
   },
   "tags": [
     "community engagement"
